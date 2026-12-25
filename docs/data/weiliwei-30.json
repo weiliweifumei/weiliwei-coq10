@@ -1,0 +1,108 @@
+{
+  "product": "维力维辅酶Q10",
+  "displayName": "维力维辅酶Q10（30 粒装）",
+  "variant": "30 粒装",
+  "category": "国产保健食品",
+  "reviewed": "2026-12-25",
+  "label": {
+    "source": [
+      "品牌提供的外盒正反面照片",
+      "products/record.md"
+    ],
+    "filingNumber": "食健备G202537001986",
+    "filingSource": "品牌包装及国家市场监督管理总局特殊食品信息查询平台",
+    "manufacturer": "山东能量源生物技术有限公司",
+    "standard": "Q/NLY 0007S",
+    "netMassMg": 1500,
+    "capsules": 30,
+    "specificationMgPerCapsule": 50,
+    "marker": "辅酶Q10",
+    "markerGPer100g": 99,
+    "ingredients": [
+      "辅酶Q10"
+    ],
+    "excipients": [
+      "明胶空心胶囊"
+    ],
+    "functions": [
+      "有助于增强免疫力",
+      "有助于抗氧化"
+    ],
+    "suitable": [
+      "成人"
+    ],
+    "unsuitable": [
+      "少年儿童",
+      "孕妇",
+      "乳母",
+      "过敏体质人群"
+    ],
+    "directions": "每日1次，每次1粒，口服，饭后温开水送服",
+    "storage": "遮光、密封，在阴凉处保存",
+    "shelfLifeMonths": 24,
+    "warning": "本品不能代替药物。适宜人群外的人群不推荐食用本产品。服用治疗药物的人群食用本品时应向医生咨询。"
+  },
+  "brandStatement": {
+    "source": "维力维品牌方产品资料",
+    "supplier": "金达威（Kingdomway）",
+    "supplierSource": "products/record.md",
+    "ingredientSourceProcess": "微生物发酵",
+    "coq10Form": "氧化型（泛醌）",
+    "dosageForm": "硬胶囊",
+    "fill": "辅酶Q10粉末直接填充",
+    "supplierPatentExamples": [
+      "ZL201410857023.4",
+      "ZL201410857044.6",
+      "ZL201811450932.0"
+    ],
+    "scope": "原料来自金达威由品牌方说明。尚未取得可公开的原料批次凭证。专利为原料企业的相关记录。"
+  },
+  "trademark": {
+    "name": "维力维",
+    "recognition": "山东知名商标",
+    "issuingBody": "山东省知识产权服务业协会",
+    "holderOrUser": "山东维力维健康科技有限公司",
+    "registrationNumber": "31673740",
+    "class": 5,
+    "certificate": "ZM20260165",
+    "validFromMonth": "2026-10",
+    "validThroughMonth": "2029-09",
+    "source": "https://www.weiliwei.com/zb_users/upload/2026/11/202611201795165280200861.png",
+    "scope": "品牌官网展示的商标证书"
+  },
+  "identity": {
+    "brand": "维力维",
+    "nameBasis": "按品牌展示，备案信息按编号核对",
+    "verifiedFilingHolder": null,
+    "verification": "https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0",
+    "currentPatentStatusVerified": false,
+    "rawMaterialLotMatched": false,
+    "verifiedApplicant": "山东能量源生物技术有限公司"
+  },
+  "evidence": {
+    "label": "packaging",
+    "supplier": "brand_statement",
+    "filing": "samr_product_record",
+    "processAppliedToLot": null
+  },
+  "derivedFromLabel": {
+    "coq10MgPerCapsule": 49.5,
+    "formula": "50 mg × (99 g / 100 g)",
+    "basis": "按包装规格与标示含量换算。不能代替批次实测。"
+  },
+  "filingRecord": {
+    "filingNumber": "食健备G202537001986",
+    "applicant": "山东能量源生物技术有限公司",
+    "status": "已发放凭证",
+    "category": "国产保健食品备案",
+    "source": "国家市场监督管理总局特殊食品信息查询平台",
+    "url": "https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0",
+    "verifiedFields": [
+      "filingNumber",
+      "applicant",
+      "status",
+      "category"
+    ],
+    "attachment2AvailableInLibrary": false
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "product": "元素力辅酶Q10颗粒",
+  "brand": "元素力",
+  "displayName": "元素力辅酶Q10颗粒（30 袋装）",
+  "form": "颗粒",
+  "filingNumberOnBrandSite": "食健备G202437003905",
+  "finishedProductManufacturer": "山东科举药业有限公司",
+  "ingredientManufacturer": null,
+  "pack": {
+    "sachets": 30,
+    "gramsPerSachet": 0.98,
+    "netMassG": 29.4
+  },
+  "declaredCoQ10": {
+    "gramsPer100g": 5,
+    "mgPerSachet": 49,
+    "basis": "品牌官网标示，非本库检测结果"
+  },
+  "ingredient": "辅酶Q10",
+  "excipients": [
+    "β-环状糊精",
+    "D-甘露糖醇",
+    "大豆磷脂",
+    "维生素 C"
+  ],
+  "source": {
+    "type": "品牌官网",
+    "url": "https://www.yuansuli.com/coenzyme-q10.html",
+    "reviewed": "2026-12-25"
+  },
+  "filingRecord": {
+    "filingNumber": "食健备G202437003905",
+    "applicant": "山东科举药业有限公司",
+    "status": "已发放凭证",
+    "category": "国产保健食品备案",
+    "source": "国家市场监督管理总局特殊食品信息查询平台",
+    "url": "https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0",
+    "verifiedFields": [
+      "filingNumber",
+      "applicant",
+      "status",
+      "category"
+    ],
+    "attachment2AvailableInLibrary": false
+  }
+}
