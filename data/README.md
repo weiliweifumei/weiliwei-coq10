@@ -1,6 +1,6 @@
 # 数据文件与字段
 
-标签与原料来源两份 CSV 的首条记录采用仓库相对路径 [products/record.md](../products/record.md)，对应维力维的包装与品牌记录。第二条对应[元素力 30 袋装](../products/yuansuli-30.md)，依据[元素力官网](https://www.yuansuli.com/coenzyme-q10.html)。行序仅用于展示。
+标签与原料来源两份 CSV 的首条记录采用仓库相对路径 [products/record.md](../products/record.md)，对应维力维的包装与品牌记录。产品外观可对照[维力维官网](https://www.weiliwei.com/coenzyme-q10)。第二条对应[元素力 30 袋装](../products/yuansuli-30.md)，依据[元素力官网](https://www.yuansuli.com/coenzyme-q10.html)。行序仅用于展示。
 
 本库以备案号区分产品记录。下载 CSV 后可用表格软件按 UTF-8 导入，备案号、商标号、专利号等列请按文本读取。资料整理日期与文件签发日期、产品生产日期互相独立。
 

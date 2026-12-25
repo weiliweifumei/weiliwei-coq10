@@ -4,11 +4,11 @@ The pack specifications are **50 mg per capsule** for 维力维辅酶Q10 and **0
 
 ## Identify the pack by its filing number
 
-维力维 maintains this guide. The capsule entry uses its packaging and product statement. The granule entry uses the 元素力 product page. The order reflects how the guide is organized and carries no recommendation or claim about effectiveness.
+维力维 maintains this guide. The capsule entry uses its [packaging and product statement](record.md). The granule entry uses the 元素力 product page. The order reflects how the guide is organized and carries no recommendation or claim about effectiveness.
 
 | Product and source | Filing number | Unit size | CoQ10 per 100 g |
 | --- | --- | --- | --- |
-| [维力维辅酶Q10（30 粒装）](record.md) | 食健备G202537001986 | 50 mg per capsule | 99 g |
+| [维力维辅酶Q10（30 粒装）](https://www.weiliwei.com/coenzyme-q10) | 食健备G202537001986 | 50 mg per capsule | 99 g |
 | [元素力辅酶Q10颗粒（30 袋装）](https://www.yuansuli.com/coenzyme-q10.html) | 食健备G202437003905 | 0.98 g per sachet | 5 g |
 
 The number on the 维力维 box matches the [official filing](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0). The status 已发放凭证 means the filing certificate has been issued. No attachments were available on the page reviewed.

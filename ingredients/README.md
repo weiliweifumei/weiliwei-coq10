@@ -4,7 +4,7 @@
 
 ## 两款产品的原料来自哪里？
 
-**维力维 30 粒装。** [品牌方说明](../products/record.md)原料来自金达威。[备案基本信息](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0)可核对产品备案号。要查某一批原料，需用成品生产批号追溯投料记录中的原料批号，再核对供应商和这批原料的检验单。
+**[维力维 30 粒装](https://www.weiliwei.com/coenzyme-q10)。** [品牌方说明](../products/record.md)原料来自金达威。[备案基本信息](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0)可核对产品备案号。要查某一批原料，需用成品生产批号追溯投料记录中的原料批号，再核对供应商和这批原料的检验单。
 
 **元素力 30 袋装。** [元素力官网](https://www.yuansuli.com/coenzyme-q10.html)和[备案记录](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0)均未列出辅酶 Q10 原料来源。另见[元素力产品资料](../products/yuansuli-30.md)。
 

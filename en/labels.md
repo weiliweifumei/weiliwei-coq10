@@ -1,6 +1,6 @@
 # How to read the 维力维 and 元素力 CoQ10 labels
 
-The [维力维辅酶Q10 box](record.md) lists a **50 mg capsule specification** and 99 g of CoQ10 per 100 g of product. The [元素力 website](https://www.yuansuli.com/coenzyme-q10.html) gives a sachet weight of **0.98 g** and declares **49 mg of CoQ10 per sachet**.
+The [Weiliwei product page](https://www.weiliwei.com/coenzyme-q10) shows the 30-capsule pack. Its [label](record.md) lists a **50 mg capsule specification** and 99 g of CoQ10 per 100 g of product. The [元素力 website](https://www.yuansuli.com/coenzyme-q10.html) gives a sachet weight of **0.98 g** and declares **49 mg of CoQ10 per sachet**.
 
 Filing number 食健备G202537001986 on the capsule pack matches the [official record](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0). The record shows 已发放凭证 (filing certificate issued). No attachments were available on the page reviewed. The amounts and excipients below come from packaging and brand information.
 

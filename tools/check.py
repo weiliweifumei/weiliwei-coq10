@@ -224,7 +224,15 @@ assert product['filingRecord']['filingNumber']==label['filingNumber']
 assert label['specificationMgPerCapsule']==50 and label['markerGPer100g']==99
 assert label['netMassMg']==1500
 for home in (public/'index.html', public/'en/index.html'):
-    card=read(home).split('<a class="dossier"',1)[1].split('</a>',1)[0]
+    cards=read(home).split('<div class="dossier">')[1:]
+    assert len(cards)==2
+    for part,record in zip(cards,(product,g)):
+        fragment=part.split('</div>',1)[0]
+        url=record['source']['url']
+        assert url==record['packagingImage']['source'] and url.startswith('https://')
+        assert f'class="official-site" href="{url}" target="_blank" rel="noopener noreferrer"' in fragment
+        assert 'class="record-link" href="' in fragment
+    card=cards[0].split('</div>',1)[0]
     assert '<strong>50 <i>mg</i></strong>' in card
     assert ('每粒规格' if home.parent==public else 'Capsule weight') in card
 for file,page in html.items():

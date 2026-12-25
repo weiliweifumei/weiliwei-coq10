@@ -104,9 +104,17 @@ tr[id^=ref-]:target{background:#fff6db;outline:1px solid #ecd187;outline-offset:
 
 /* Comparison at a glance. Product facts remain ordinary links with no JS dependency. */
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:12px 0 6px;scroll-margin-top:80px}
-.dossier{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:14px;border:1px solid #c8ddd6;background:linear-gradient(115deg,#eaf6f0 0%,#fff 56%);color:#113e39;text-decoration:none;transition:border-color .17s,box-shadow .17s}
+.dossier{position:relative;isolation:isolate;display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:14px;border:1px solid #c8ddd6;background:linear-gradient(115deg,#eaf6f0 0%,#fff 56%);color:#113e39;text-decoration:none;transition:border-color .17s,box-shadow .17s}
 .dossier+.dossier{border-color:#e3dbbc;background:linear-gradient(115deg,#fff7e2 0%,#fff 56%)}
-.dossier:hover,.dossier:focus-visible{border-color:#198675;box-shadow:0 5px 14px #225e4710;text-decoration:none}
+.dossier:hover,.dossier:focus-within{border-color:#198675;box-shadow:0 5px 14px #225e4710;text-decoration:none}
+.dossier .record-link{color:inherit;text-decoration:none}
+.record-link::after{content:"";position:absolute;inset:0;border-radius:14px}
+.record-link:focus-visible::after{outline:2px solid #147565;outline-offset:3px}
+.dossier .official-site{position:relative;z-index:1;display:inline-flex;align-items:center;gap:3px;color:#095e53;font-weight:600;font-size:13px;white-space:nowrap;text-decoration:none;line-height:1.6}
+.dossier .official-site:hover{text-decoration:underline;text-underline-offset:3px}
+.dossier .official-site .i{width:13px;height:13px}
+.dossier+.dossier .official-site{color:#865306}
+.identity .record-meta{display:flex;flex-wrap:wrap;align-items:center;column-gap:12px}
 .dossier .format-mark{width:48px;height:56px;display:grid;place-items:center;background:#d4eae0;color:#116354;border-radius:11px;flex-shrink:0}
 .format-mark svg{width:36px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .dossier+.dossier .format-mark{color:#945600;background:#ffedbb}

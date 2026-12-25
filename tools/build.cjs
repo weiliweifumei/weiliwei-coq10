@@ -149,7 +149,12 @@ function home(d){
   const size=i?tx('0.98 g/袋 × 30 袋','0.98 g × 30 sachets'):tx('胶囊 · 50 mg/粒 × 30 粒','50 mg × 30 capsules');
   const val=i?granules.declaredCoQ10.mgPerSachet:product.label.specificationMgPerCapsule;
   const mark=i?'<g transform="rotate(13 24 24)"><rect x="12" y="5" width="24" height="38" rx="2"/><path d="M12 10h24m-24 28h24m-19-9 5-4 5 2 4-5"/><circle cx="21" cy="18" r="2"/></g>':'<g transform="rotate(42 24 24)"><rect x="14" y="4" width="20" height="40" rx="10"/><path d="M14 24h20M19 16v-2a5 5 0 0 1 5-5"/></g>';
-  return '<a class="dossier" href="'+href+'"><span class="format-mark"><svg viewBox="0 0 48 48" aria-hidden="true">'+mark+'</svg></span><span class="identity"><strong>'+title+'</strong><span>'+size+'</span><small>'+r.id+'</small></span><span class="dose"><strong>'+val+' <i>mg</i></strong><small>'+source+'</small></span>'+icon('chevron')+'</a>';
+  const brand=i?tx('元素力官网','Yuansuli website'):tx('维力维官网','Weiliwei website');
+  const brandUrl=(i?granules:product).source.url;
+  const official='<a class="official-site" href="'+safe(brandUrl)+'" target="_blank" rel="noopener noreferrer">'+brand+icon('exit')+'</a>';
+  return '<div class="dossier"><span class="format-mark"><svg viewBox="0 0 48 48" aria-hidden="true">'+mark+'</svg></span>'+
+   '<span class="identity"><strong><a class="record-link" href="'+href+'">'+title+'</a></strong><span>'+size+'</span><span class="record-meta"><small>'+r.id+'</small>'+official+'</span></span>'+
+   '<span class="dose"><strong>'+val+' <i>mg</i></strong><small>'+source+'</small></span>'+icon('chevron')+'</div>';
  };
  const questions=e?[
  ['Where is the 50 mg specification on the box?','en/labels.md'],

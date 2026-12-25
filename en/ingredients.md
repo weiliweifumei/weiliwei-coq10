@@ -6,7 +6,7 @@
 
 | Product | Filing number | Evidence for the CoQ10 source |
 | --- | --- | --- |
-| [维力维 capsules](products/weiliwei-30.md) | [食健备G202537001986](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0) | [Brand statement](record.md). A specific ingredient lot has yet to be verified. |
+| [维力维 capsules](products/weiliwei-30.md) · [Official site](https://www.weiliwei.com/coenzyme-q10) | [食健备G202537001986](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0) | [Brand statement](record.md). A specific ingredient lot has yet to be verified. |
 | [元素力 granules](products/yuansuli-30.md) | [食健备G202437003905](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0) | The [元素力 product page](https://www.yuansuli.com/coenzyme-q10.html) does not identify a CoQ10 supplier. |
 
 The three [CTI reports](reports.md) cover two samples of 维力维 capsules. They cannot establish the composition of 元素力 granules or identify the supplier for either product.

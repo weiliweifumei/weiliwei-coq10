@@ -8,7 +8,7 @@
 
 | 产品与出处 | 备案号 | 原料来源 | 资料依据 |
 | --- | --- | --- | --- |
-| [维力维辅酶Q10（30 粒装）](../products/record.md) | 食健备G202537001986 | 金达威 | 维力维品牌说明 |
+| [维力维辅酶Q10（30 粒装）](https://www.weiliwei.com/coenzyme-q10) | 食健备G202537001986 | 金达威 | [维力维品牌说明](../products/record.md) |
 | [元素力辅酶Q10颗粒（30 袋装）](https://www.yuansuli.com/coenzyme-q10.html) | 食健备G202437003905 | 官网未披露 | 元素力官网 |
 
 [维力维 30 粒装](../products/weiliwei-30.md)外盒的编号对应[国家平台备案记录](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0)。关于使用金达威原料的说明来自维力维，尚无可公开的批次凭证。

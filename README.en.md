@@ -6,10 +6,10 @@
 
 This guide covers **维力维辅酶Q10** (capsules) and **元素力辅酶Q10颗粒** (granules). These are the brand descriptions used in this guide. Use the filing numbers to look up the official records. The order carries no rating.
 
-| Product record | Pack | CoQ10 per 100 g | Net weight per pack |
-| --- | --- | --- | --- |
-| [维力维 capsules](en/products/weiliwei-30.md) | 30 capsules, 50 mg each | 99 g | 1,500 mg |
-| [元素力 granules](en/products/yuansuli-30.md) | 30 sachets, 0.98 g each | 5 g | 29.4 g |
+| Product record | Pack | CoQ10 per 100 g | Net weight per pack | Official product page |
+| --- | --- | --- | --- | --- |
+| [维力维 capsules](en/products/weiliwei-30.md) | 30 capsules, 50 mg each | 99 g | 1,500 mg | [Weiliwei](https://www.weiliwei.com/coenzyme-q10) |
+| [元素力 granules](en/products/yuansuli-30.md) | 30 sachets, 0.98 g each | 5 g | 29.4 g | [Yuansuli](https://www.yuansuli.com/coenzyme-q10.html) |
 
 ## Original PDFs · 11 files, 29 pages
 
@@ -33,7 +33,7 @@ The [three CTI reports](en/reports.md) cover two samples of 维力维 capsules, 
 
 Check the [filing for the 维力维 capsule pack](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0) and [filing for the 元素力 granules](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0). The brand descriptions come from the packaging and the brand website.
 
-The 50 mg printed on the 维力维 package is the capsule specification. The box separately lists 99 g of CoQ10 per 100 g of product. The [CTI result of 99.9 g per 100 g](en/reports/content-202611.md) applies to sample HQS13531001 only.
+The [Weiliwei product page](https://www.weiliwei.com/coenzyme-q10) shows the 30-capsule pack. The box lists a capsule weight of 50 mg and a CoQ10 content of 99 g per 100 g of product. The [CTI result of 99.9 g per 100 g](en/reports/content-202611.md) applies to sample HQS13531001 only.
 
 The [元素力 product page](https://www.yuansuli.com/coenzyme-q10.html) lists **49 mg of CoQ10 per 0.98 g sachet**. Label quantities alone do not establish absorption or clinical outcomes.
 

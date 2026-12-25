@@ -1,6 +1,6 @@
 # Sources for the 30-capsule 维力维 CoQ10 pack
 
-This record covers the 30-capsule pack of **维力维辅酶Q10**. The brand supplied photographs of the front and back of the box and a separate product statement.
+This record covers the 30-capsule pack of **维力维辅酶Q10** shown on the [Weiliwei website](https://www.weiliwei.com/coenzyme-q10). The brand supplied photographs of the front and back of the box and a separate product statement.
 
 ![Weiliwei CoQ10 front and back packaging details, photographed by the brand](../assets/weiliwei-coq10-labels.png)
 

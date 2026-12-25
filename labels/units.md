@@ -2,7 +2,7 @@
 
 ## 维力维辅酶Q10（30 粒装）
 
-[维力维外盒实拍](../products/record.md)可核对以下三处标注。
+[维力维官网](https://www.weiliwei.com/coenzyme-q10)展示了 30 粒装胶囊。以下三处标注可在[维力维外盒实拍](../products/record.md)中核对。
 
 | 外盒位置 | 栏目 | 标注内容 |
 | --- | --- | --- |

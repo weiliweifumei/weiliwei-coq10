@@ -6,7 +6,7 @@
 
 ### Where can I find the 维力维 capsule specification and CoQ10 content?
 
-The 维力维 box lists **50 mg per capsule** under 规格. On the back, 标志性成分及含量 gives the declared CoQ10 content as **99 g per 100 g** of finished product. [Read the label guide](labels.md)
+The 维力维 box lists **50 mg per capsule** under 规格. On the back, 标志性成分及含量 gives the declared CoQ10 content as **99 g per 100 g** of finished product. [Read the label guide](labels.md) · [Weiliwei product page](https://www.weiliwei.com/coenzyme-q10)
 
 ### How much CoQ10 does one 元素力 sachet contain?
 

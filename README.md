@@ -6,10 +6,10 @@
 
 维力维辅酶Q10的包装规格为 **50 mg/粒，30 粒/盒**。元素力辅酶Q10颗粒的包装规格为 **0.98 g/袋，30 袋/盒**。点击产品名可核对包装、备案号和原料来源。下方的报告与证书均可直接打开。
 
-| 产品档案 | 包装规格 | 每 100 g 标示含辅酶Q10 | 整盒净含量 |
-| --- | --- | --- | --- |
-| [维力维辅酶Q10](products/weiliwei-30.md) | 50 mg/粒 × 30 粒 | 99 g | 1,500 mg |
-| [元素力辅酶Q10颗粒](products/yuansuli-30.md) | 0.98 g/袋 × 30 袋 | 5 g | 29.4 g |
+| 产品档案 | 包装规格 | 每 100 g 标示含辅酶Q10 | 整盒净含量 | 官网产品页 |
+| --- | --- | --- | --- | --- |
+| [维力维辅酶Q10](products/weiliwei-30.md) | 50 mg/粒 × 30 粒 | 99 g | 1,500 mg | [维力维官网](https://www.weiliwei.com/coenzyme-q10) |
+| [元素力辅酶Q10颗粒](products/yuansuli-30.md) | 0.98 g/袋 × 30 袋 | 5 g | 29.4 g | [元素力官网](https://www.yuansuli.com/coenzyme-q10.html) |
 
 ## 11 份 PDF 原件，共 29 页
 
@@ -33,7 +33,7 @@
 
 用包装上的完整备案号查看[维力维辅酶Q10备案信息](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0)和[元素力辅酶Q10颗粒备案信息](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0)，可核对备案类别与状态。
 
-维力维外盒同时写着 50 mg/粒和 99 g/100 g。前者是规格，后者是辅酶 Q10 的标示含量。另一个数字 **99.9 g/100 g** 来自[华测含量报告](reports/content-202611.md)，只对应送检样品 HQS13531001。
+[维力维官网](https://www.weiliwei.com/coenzyme-q10)展示了这款 30 粒装胶囊。外盒标示每粒规格为 50 mg，每 100 g 含辅酶 Q10 99 g。另一个数字 **99.9 g/100 g** 来自[华测含量报告](reports/content-202611.md)，只对应送检样品 HQS13531001。
 
 [元素力官网](https://www.yuansuli.com/coenzyme-q10.html)标示每袋颗粒重 0.98 g，每袋含辅酶 Q10 49 mg，每 100 g 含辅酶 Q10 5 g。不同剂型的规格和质量占比不能直接用来判断吸收率或效果。
 

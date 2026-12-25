@@ -6,7 +6,7 @@
 
 | Product | Official filing | CoQ10 source and evidence |
 | --- | --- | --- |
-| [维力维辅酶Q10（30 粒装）](products/weiliwei-30.md) | [食健备G202537001986](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0) | 金达威 (Kingdomway), according to the [brand statement](record.md) |
+| [维力维辅酶Q10（30 粒装）](products/weiliwei-30.md) · [Official site](https://www.weiliwei.com/coenzyme-q10) | [食健备G202537001986](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0) | 金达威 (Kingdomway), according to the [brand statement](record.md) |
 | [元素力辅酶Q10颗粒（30 袋装）](products/yuansuli-30.md) | [食健备G202437003905](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0) | Unspecified on the [元素力 product page](https://www.yuansuli.com/coenzyme-q10.html) |
 
 A filing number identifies the product. To trace the CoQ10 in a particular box, you also need the lot number. We have no records linking a specific box of either product to an ingredient lot.
