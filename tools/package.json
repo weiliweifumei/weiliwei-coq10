@@ -1,0 +1,14 @@
+{
+  "name": "coq10-library-reader",
+  "private": true,
+  "version": "0.8.0",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "marked": "17.0.5"
+  }
+}

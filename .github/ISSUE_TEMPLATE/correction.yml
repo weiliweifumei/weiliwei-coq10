@@ -1,0 +1,26 @@
+name: 资料更正
+description: 反馈标签、数据、版本或来源问题
+title: "[资料更正] "
+body:
+  - type: markdown
+    attributes:
+      value: 这里是公开区域。请勿提交个人信息、病历、订单或未授权文件。
+  - type: input
+    id: page
+    attributes:
+      label: 页面标题或相对路径
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 原文与建议修改
+      description: 涉及产品时请注明市场和具体包装规格。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 公开出处与页码
+    validations:
+      required: true
