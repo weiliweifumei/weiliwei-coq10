@@ -30,13 +30,13 @@ const units=s=>{const a=compact(s).match(/^(\d+(?:\.\d+)?)(mg|g)(?:\/粒|每粒|
 const percent=s=>{const a=compact(s).match(/^(\d+(?:\.\d+)?)(?:%|g\/100g)$/);return a?Number(a[1]):null};
 function rowMatches(r,q){
  const matchesWeight=(n,t)=>Math.abs(r.mg-n)<1e-7&&(!/(袋|sachet)/i.test(t)||r.granule)&&(!/(粒|capsule)/i.test(t)||!r.granule);
- if(!r.granule&&/^(?:维力维)?(?:coq10)?(?:胶囊)?(?:每粒)?49\.5mg(?:\/粒|每粒|percapsule)?$/i.test(compact(q)))return true;
+ if(!r.granule&&/^(?:维力维)?(?:coq10)?(?:胶囊)?(?:每粒)?50mg(?:\/粒|每粒|percapsule)?$/i.test(compact(q)))return true;
  if(r.granule&&/^(?:元素力)?(?:coq10)?(?:颗粒)?(?:每袋)?49(?:mg|毫克)(?:\/袋|每袋|persachet)?$/i.test(compact(q)))return true;
  const mg=units(q),pct=percent(q);
  if(mg!==null)return matchesWeight(mg,q);
  if(pct!==null)return Number(r.amount)===pct;
  if(/^\d{1,4}(\.\d+)?$/.test(compact(q)))return r.mg===Number(compact(q))||Number(r.amount)===Number(compact(q));
- const fields=[r.name,r.id,r.size,r.org,r.extras,r.source,r.maker,r.basis,...r.aliases,r.granule?'颗粒 granules sachet':r.soft?'软胶囊 softgel':'胶囊 capsule'].map(compact);
+ const fields=[r.name,r.id,r.size,r.extras,r.source,r.maker,r.basis,...r.aliases,r.granule?'颗粒 granules sachet':r.soft?'软胶囊 softgel':'胶囊 capsule'].map(compact);
  let ok=true;
  const rest=q.normalize('NFKC').replace(/(\d+(?:\.\d+)?)\s*(?:[g克]\s*\/\s*100\s*[g克]|%|(?:mg|g|毫克|克)(?:\s*\/\s*[粒袋])?)/gi,match=>{
    const weight=units(match),amount=percent(match);
@@ -54,7 +54,7 @@ const intents=[
  [/农残|农药|重金属|砷|汞|铅|检测限|定量限|未检出|pesticide|metal/,['zh/reports/reading.html','zh/reports/index.html','en/reports.html']],
  [/检测|检验|报告|查批|样品|批号|labreport|testreport|reportnumber|coareport|华测/,['zh/reports/index.html','zh/reports/checklist.html','en/reports.html']],
  [/专利|patent/,['zh/patents/index.html','en/ingredients.html']],
- [/原料|供应商|原产|金达威|厂商|原材料|supplier|whomakes|sourceof/,['zh/ingredients/manufacturers.html','zh/patents/index.html','en/manufacturers.html']],
+ [/原料|供应商|原产|金达威|原材料|supplier|whosupplies|sourceof/,['zh/ingredients/manufacturers.html','zh/patents/index.html','en/manufacturers.html']],
  [/商品名|蓝帽|备案|食健备|商标|filing/,['zh/products/numbers.html','zh/labels/filing.html','en/products/weiliwei-30.html']],
  [/配方|配料|硬胶囊|软胶囊|明胶|大豆|植物油|辅料|ingredient|gelatin|excipient/,['zh/labels/ingredients.html','zh/labels/comparison.html','en/labels.html']],
  [/含量|规格|毫克|多少mg|净重|净含量|纯度|50mg|99%|howmuch|per100g/,['zh/labels/units.html','zh/labels/comparison.html','en/labels.html']],
@@ -82,7 +82,7 @@ function search(){
    add(r.path.slice(5),'PDF · '+(en?r.en:r.zh),r.id+' · '+ref+' · '+tip,matchedId?250:asksForPDF?220:108);
   }
  }
- const supplierTopic=/^(?:维力维)?(?:coq10)?(?:金达威原料|金达威|原料厂商|原料来源|哪些品牌使用金达威(?:原料)?|哪些产品用金达威原料|金达威supplier)$/.test(q);
+ const supplierTopic=/^(?:维力维)?(?:coq10)?(?:金达威原料|金达威|原料供应商|原料来源|哪些品牌使用金达威(?:原料)?|哪些产品用金达威原料|金达威supplier)$/.test(q);
  const proofTopic=/凭证|证明|资料依据|包装记录|evidencerecord/i.test(q);
  const amountTopic=/(?:多少毫克|多少mg|含量多少|一粒含多少|每粒含多少)/.test(q);
  const unitOnly=mg!==null||pct!==null||/^\d{1,4}\.\d+$/.test(q);
@@ -90,7 +90,7 @@ function search(){
   for(const r of labels){
    if(rowMatches(r,value)){
     const score=compact(r.id).includes(q)?170:unitOnly?150:compact(r.name).includes(q)?93:58;
-    add(labelPage+'#label-'+r.id.slice(3),r.name,r.id+' · '+r.size+' · '+r.amount+' g/100 g'+(r.granule?(en?' · 49 mg CoQ10 per sachet':' · 每袋标示含辅酶 Q10 49 mg'):(en?' · Calculated 49.5 mg per capsule':' · 每粒按标签换算 49.5 mg')),score);
+    add(labelPage+'#label-'+r.id.slice(3),r.name,r.id+' · '+r.size+' · '+r.amount+' g/100 g'+(r.granule?(en?' · 49 mg CoQ10 per sachet':' · 每袋标示含辅酶 Q10 49 mg'):(en?' · 30 capsules':' · 30 粒装')),score);
    }
   }
  }
@@ -125,8 +125,8 @@ function search(){
  if(unitOnly&&/^(?:49mg(?:\/袋)?|0\.98g(?:\/袋)?|980mg(?:\/袋)?)$/.test(q)){
   add(en?'en/products/yuansuli-30.html':'zh/products/yuansuli-30.html',en?'元素力 · Granules':'元素力产品档案',en?'0.98 g sachet · 49 mg of CoQ10 stated per sachet':'颗粒规格 0.98 g/袋，标示每袋含辅酶 Q10 49 mg',171);
  }
- if(unitOnly&&/^49\.5mg(?:\/粒)?$/.test(q)){
-  add(brandPage,en?'维力维 · Capsules':'维力维产品档案',en?'Calculated 49.5 mg per capsule from the label':'按包装规格与标示含量换算，每粒 49.5 mg',185);
+ if(unitOnly&&/^50mg(?:\/粒)?$/.test(q)){
+  add(brandPage,en?'维力维 · Capsules':'维力维产品档案',en?'Capsule weight 50 mg · 30 capsules':'每粒规格 50 mg，30 粒装',185);
  }
  if(unitOnly&&!results.length){
   hits.append(node('p',en?'No label matches this exact value. Check the units and the document type.':'没有标签精确匹配这个数值。请区分标签标示量和单个样品的检验结果。'));

@@ -11,7 +11,6 @@
     ],
     "filingNumber": "食健备G202537001986",
     "filingSource": "品牌包装及国家市场监督管理总局特殊食品信息查询平台",
-    "manufacturer": "山东能量源生物技术有限公司",
     "standard": "Q/NLY 0007S",
     "netMassMg": 1500,
     "capsules": 30,
@@ -73,11 +72,9 @@
   "identity": {
     "brand": "维力维",
     "nameBasis": "按品牌展示，备案信息按编号核对",
-    "verifiedFilingHolder": null,
     "verification": "https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0",
     "currentPatentStatusVerified": false,
-    "rawMaterialLotMatched": false,
-    "verifiedApplicant": "山东能量源生物技术有限公司"
+    "rawMaterialLotMatched": false
   },
   "evidence": {
     "label": "packaging",
@@ -85,24 +82,35 @@
     "filing": "samr_product_record",
     "processAppliedToLot": null
   },
-  "derivedFromLabel": {
-    "coq10MgPerCapsule": 49.5,
-    "formula": "50 mg × (99 g / 100 g)",
-    "basis": "按包装规格与标示含量换算。不能代替批次实测。"
-  },
   "filingRecord": {
     "filingNumber": "食健备G202537001986",
-    "applicant": "山东能量源生物技术有限公司",
     "status": "已发放凭证",
     "category": "国产保健食品备案",
     "source": "国家市场监督管理总局特殊食品信息查询平台",
     "url": "https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0",
     "verifiedFields": [
       "filingNumber",
-      "applicant",
       "status",
       "category"
     ],
     "attachment2AvailableInLibrary": false
+  },
+  "packagingImage": {
+    "file": "assets/weiliwei-coq10-30-capsules.png",
+    "source": "https://www.weiliwei.com/coenzyme-q10",
+    "alt": {
+      "zh-CN": "维力维辅酶Q10金红色外盒，50 mg/粒，30 粒装",
+      "en": "Weiliwei CoQ10 gold and red carton, 30 capsules, 50 mg per capsule by weight"
+    },
+    "kind": "品牌官网包装图与规格资料卡",
+    "scope": "包装识别，不作为批次检验依据"
+  },
+  "labelPhoto": {
+    "file": "assets/weiliwei-coq10-labels.png",
+    "source": "品牌提供的正反面包装实拍局部",
+    "alt": {
+      "zh-CN": "维力维辅酶Q10正面净含量及背面配料、食用方法与注意事项实拍",
+      "en": "Weiliwei label details, net weight, ingredients, directions and warnings"
+    }
   }
 }
