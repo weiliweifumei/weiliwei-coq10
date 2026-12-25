@@ -2,11 +2,11 @@
 
 如果有人说“纯度 99%”，先问这行数值出自哪一页、样品是什么。原料供应商的检验单、成品外盒和成品送检报告，分别对应不同对象。
 
-## 两款产品的原料厂商能查到哪一步？
+## 两款产品的原料来自哪里？
 
-**维力维 30 粒装。** [品牌方说明](../products/record.md)原料来自金达威。[备案基本信息](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0)把山东能量源生物技术有限公司列为申报企业。要查某一批原料，需用成品生产批号追溯投料记录中的原料批号，再核对供应商和这批原料的检验单。
+**维力维 30 粒装。** [品牌方说明](../products/record.md)原料来自金达威。[备案基本信息](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0)可核对产品备案号。要查某一批原料，需用成品生产批号追溯投料记录中的原料批号，再核对供应商和这批原料的检验单。
 
-**元素力 30 袋装。** [元素力官网](https://www.yuansuli.com/coenzyme-q10.html)列出的成品生产企业为山东科举药业有限公司，[备案记录](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0)列其为申报企业。现有资料未列明确的辅酶 Q10 原料厂商。本库保留这一项为待核实，另见[元素力产品资料](../products/yuansuli-30.md)。
+**元素力 30 袋装。** [元素力官网](https://www.yuansuli.com/coenzyme-q10.html)和[备案记录](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0)均未列出辅酶 Q10 原料来源。另见[元素力产品资料](../products/yuansuli-30.md)。
 
 ## 从原料到成品要核对哪些资料？
 
@@ -27,10 +27,10 @@
 
 ## 配料和含量该怎样分开读？
 
-[元素力辅酶Q10颗粒](../products/yuansuli-30.md)的辅料包括 β-环状糊精、D-甘露糖醇、大豆磷脂和维生素 C。每袋 0.98 g 是整袋颗粒的重量，49 mg 是其中辅酶 Q10 的标示量。两者都不能用来推算上游原料的纯度。
+[元素力辅酶Q10颗粒](../products/yuansuli-30.md)的辅料包括 β-环状糊精、D-甘露糖醇、大豆磷脂和维生素 C。每袋 0.98 g 是整袋颗粒的重量，49 mg 是其中辅酶 Q10 的标示量。上游原料的纯度需另查原料检验单。
 
 “胶囊内容物只含辅酶 Q10”和“辅料列有明胶空心胶囊”可以同时成立。一条在描述囊内材料，另一条包含了囊壳。对明胶有要求的读者，不能只看内容物一句话。
 
 [华测报告原件](../reports/README.md)中列出的受检产品为维力维辅酶Q10，结果只对应所列样品。查询元素力辅酶Q10颗粒的实测指标，需要找到对应产品的检验记录。
 
-[查看标签索引](../labels/comparison.md) · [按备案号核对原料生产厂商](manufacturers.md) · [检测报告怎么读](../reports/reading.md) · [返回资料库](../README.md)
+[查看标签索引](../labels/comparison.md) · [按备案号核对原料来源](manufacturers.md) · [检测报告怎么读](../reports/reading.md) · [返回资料库](../README.md)

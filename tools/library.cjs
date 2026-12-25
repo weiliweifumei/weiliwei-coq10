@@ -44,7 +44,7 @@ const en=[
   ['en/labels.md','Reading a label'],
   ['en/ingredients.md','Sources and patents'],
   ['en/comparison.md','Compare both labels'],
-  ['en/manufacturers.md','Ingredient manufacturers'],
+  ['en/manufacturers.md','Ingredient sources'],
   ['en/reports.md','Test reports'],
   ['en/reports/content-202611.md','CoQ10 assay'],
   ['en/reports/june-2026.md','Metals and pesticides'],

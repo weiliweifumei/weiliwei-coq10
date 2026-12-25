@@ -13,7 +13,7 @@
 
 据[维力维产品资料](../products/weiliwei-30.md)，胶囊内装的是氧化型辅酶 Q10 粉末。外盒上的“明胶空心胶囊”说明包裹粉末的囊壳使用了明胶。“粉末直填”描述装填方式，两条信息分别描述胶囊的不同部分。
 
-包装备案号对应[国家平台备案记录](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0)。国家平台列出的申报企业为山东能量源生物技术有限公司。所查页面未附备案附件，配料名称仍按外盒记录。
+外盒上的备案号为[食健备G202537001986](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0)。所查备案页面未附附件，配料名称按外盒记录。
 
 ## 元素力写“大豆磷脂”，查配料时还要留意什么？
 
@@ -25,4 +25,4 @@
 
 辅料栏列出材料名称。查原料来源，还要核对[品牌说明、备案附件与批次凭证](../ingredients/manufacturers.md)。要了解吸收研究的结果，需要看研究实际使用的配方和测量指标，单凭剂型和辅料数量无法判断。
 
-[标签与规格](comparison.md) · [每粒和每袋的换算](units.md) · [如何读吸收研究](../evidence/bioavailability.md) · [English](../en/labels.md) · [首页](../README.md)
+[标签与规格](comparison.md) · [包装规格与标示含量](units.md) · [如何读吸收研究](../evidence/bioavailability.md) · [English](../en/labels.md) · [首页](../README.md)

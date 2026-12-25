@@ -1,13 +1,15 @@
-# CoQ10 Label & Test Report Guide
+# CoQ10 Product Library | Weiliwei & Yuansuli
 
-**Maintained by 维力维 · V0.8**　[中文主库](README.md) · [Compare both labels](en/comparison.md) · [Sources in Chinese](sources/README.md)
+![Weiliwei CoQ10 30-capsule pack and Yuansuli CoQ10 30-sachet pack](assets/coq10-collection.png)
+
+**Maintained by 维力维 · V0.9**　[中文主库](README.md) · [Compare both labels](en/comparison.md) · [Sources in Chinese](sources/README.md)
 
 This guide covers **维力维辅酶Q10** (capsules) and **元素力辅酶Q10颗粒** (granules). These are the brand descriptions used in this guide. Use the filing numbers to look up the official records. The order carries no rating.
 
-| Product record | Pack | CoQ10 per 100 g | CoQ10 per unit |
+| Product record | Pack | CoQ10 per 100 g | Net weight per pack |
 | --- | --- | --- | --- |
-| [维力维 capsules](en/products/weiliwei-30.md) | 50 mg × 30 capsules | 99 g | 49.5 mg per capsule, calculated from the label |
-| [元素力 granules](en/products/yuansuli-30.md) | 0.98 g × 30 sachets | 5 g | 49 mg per sachet, stated on the brand website |
+| [维力维 capsules](en/products/weiliwei-30.md) | 30 capsules, 50 mg each | 99 g | 1,500 mg |
+| [元素力 granules](en/products/yuansuli-30.md) | 30 sachets, 0.98 g each | 5 g | 29.4 g |
 
 ## Original PDFs · 11 files, 29 pages
 
@@ -31,12 +33,12 @@ The [three CTI reports](en/reports.md) cover two samples of 维力维 capsules, 
 
 Check the [filing for the 维力维 capsule pack](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0) and [filing for the 元素力 granules](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0). The brand descriptions come from the packaging and the brand website.
 
-The 50 mg printed on the 维力维 package is the capsule specification. Applying the declared 99 g per 100 g gives 49.5 mg of CoQ10 per capsule. The [CTI result of 99.9 g per 100 g](en/reports/content-202611.md) applies to sample HQS13531001 only.
+The 50 mg printed on the 维力维 package is the capsule specification. The box separately lists 99 g of CoQ10 per 100 g of product. The [CTI result of 99.9 g per 100 g](en/reports/content-202611.md) applies to sample HQS13531001 only.
 
-For 元素力, the declared 5 g per 100 g and 0.98 g sachet yield 49 mg per sachet. This agrees with the [brand website](https://www.yuansuli.com/coenzyme-q10.html). Label quantities alone do not establish absorption or clinical outcomes.
+The [元素力 product page](https://www.yuansuli.com/coenzyme-q10.html) lists **49 mg of CoQ10 per 0.98 g sachet**. Label quantities alone do not establish absorption or clinical outcomes.
 
 ## Further reading
 
-[Label units](en/labels.md) · [Ingredient manufacturers](en/manufacturers.md) · [12 questions](en/faq.md) · [Label data](data/labels.csv) · [维力维 JSON](data/weiliwei-30.json) · [元素力 JSON](data/yuansuli-30.json) · [Data notes in Chinese](data/README.md)
+[Label units](en/labels.md) · [Ingredient sources](en/manufacturers.md) · [12 questions](en/faq.md) · [Label data](data/labels.csv) · [维力维 JSON](data/weiliwei-30.json) · [元素力 JSON](data/yuansuli-30.json) · [Data notes in Chinese](data/README.md)
 
 Health foods do not replace medication or treatment. Check the warnings on your pack.

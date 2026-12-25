@@ -2,28 +2,30 @@
 
 **元素力辅酶Q10颗粒**每盒 30 袋，每袋颗粒重 **0.98 g**。元素力官网标示，每袋含辅酶 Q10 **49 mg**。
 
-[元素力官网原始资料](https://www.yuansuli.com/coenzyme-q10.html) · [下载产品数据](../data/yuansuli-30.json) · [English](../en/products/yuansuli-30.md)
+![元素力辅酶Q10颗粒红色外盒与独立小袋，0.98 g/袋，30 袋装](../assets/yuansuli-coq10-30-sachets.png)
 
-## 怎么从包装上的两个数字读出每袋含量？
+红色外盒与独立小袋见[元素力官网](https://www.yuansuli.com/coenzyme-q10.html)。核对时请认准备案号 **食健备G202437003905**。
 
-每 100 g 颗粒中含 5 g 辅酶 Q10，相当于每克颗粒中含 50 mg。按每袋 0.98 g 换算，**0.98 × 50 = 49 mg**，与官网的每袋标示量相符。这是按标签换算的数值，不代表某一批产品的实测结果。
+[对照两款产品](../labels/comparison.md) · [下载产品数据](../data/yuansuli-30.json) · [English](../en/products/yuansuli-30.md)
+
+## 30 袋装的规格与成分
 
 | 核对项目 | 元素力官网所列信息 |
 | --- | --- |
 | 备案号 | 食健备G202437003905 |
-| 成品生产企业 | 山东科举药业有限公司 |
 | 剂型与包装 | 颗粒，0.98 g/袋，30 袋/盒，净含量 29.4 g |
 | 原料 | 辅酶 Q10 |
 | 辅料 | β-环状糊精、D-甘露糖醇、大豆磷脂、维生素 C |
-| 标志性成分 | 每 100 g 含辅酶 Q10 5 g |
+| 标志性成分及含量 | 每 100 g 含辅酶 Q10 5 g |
+| 每袋辅酶 Q10 标示量 | 49 mg |
 | 包装条码 | 6942391819943 |
 
 ## 怎样核对备案信息？
 
-[市场监管总局备案记录](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0)显示，备案号为 **食健备G202437003905**，申报企业为山东科举药业有限公司，备案状态为“已发放凭证”。如果链接只显示查询首页，请选择“保健食品备案”，在高级查询中输入完整备案号。
+[市场监管总局备案记录](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0)显示，备案号为 **食健备G202437003905**，状态为“已发放凭证”。如果链接只显示查询首页，请选择“保健食品备案”，在高级查询中输入完整备案号。
 
-30 袋装的包装规格和标示含量来自[品牌产品页](https://www.yuansuli.com/coenzyme-q10.html)。该页列出成品生产企业，未列原料生产厂商。我们尚未取得备案附件 2，原料厂商一栏留空。
+30 袋装的规格和标示含量来自[元素力官网](https://www.yuansuli.com/coenzyme-q10.html)。官网未列明辅酶 Q10 原料来源，本库尚未取得备案附件 2 或批次供货凭证。
 
-本条目由维力维维护。本站 3 份华测报告仅涉及维力维辅酶Q10送检样品。金达威专利证书也不能证明这款颗粒使用了哪家企业的原料。
+本条目由维力维维护。本站 3 份华测报告仅涉及维力维辅酶Q10送检样品。金达威专利证书无法单独证明这款颗粒的原料来源。
 
-[产品标签索引](../labels/comparison.md) · [原料厂商索引](../ingredients/manufacturers.md) · [资料来源](../sources/README.md) · [首页](../README.md)
+[产品标签索引](../labels/comparison.md) · [原料来源](../ingredients/manufacturers.md) · [资料来源](../sources/README.md) · [首页](../README.md)

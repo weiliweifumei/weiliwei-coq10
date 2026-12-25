@@ -119,7 +119,7 @@ tr[id^=ref-]:target{background:#fff6db;outline:1px solid #ecd187;outline-offset:
 .dose strong{font-size:27px;font-family:"Segoe UI",Arial,sans-serif;color:#116354;line-height:1.2}
 .dose i{font-size:15px;font-weight:600;font-style:normal}
 .dossier+.dossier .dose strong{color:#925908}
-.equations{margin:20px 0 10px}.equations p{display:flex;gap:15px;align-items:center;font-size:15px;margin:6px 0;color:#1d534b}.equations b{min-width:56px}
+.declarations{margin:20px 0 10px}.declarations p{display:flex;gap:15px;align-items:center;font-size:15px;margin:6px 0;color:#1d534b}.declarations b{min-width:56px}
 #sources{scroll-margin-top:84px}.hero h1{letter-spacing:-.7px}
 .home-note>h2:first-child{margin-top:0}
 @media(max-width:1070px){

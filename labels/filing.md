@@ -15,13 +15,13 @@
 | 需要核对的项目 | 核对方法 |
 | --- | --- |
 | 产品名称 | 对照实物上的产品全称，正面突出显示的商标可能与产品全称不同 |
-| 企业 | 按角色区分备案人、受托生产企业、品牌方，不能要求三者名称一律相同 |
+| 备案号 | 逐位核对外盒与查询结果中的文字前缀、字母和数字 |
 | 剂型和规格 | 核对胶囊或颗粒，保留每粒或每袋的原始单位 |
 | 说明书 | 查看原辅料、保健功能、适宜人群、注意事项与食用方法 |
 
-维力维辅酶Q10的外盒标有[食健备G202537001986](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0)。国家平台列出申报企业和备案状态，未列送检样品编号。
+维力维辅酶Q10的外盒标有[食健备G202537001986](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0)。国家平台显示的备案状态为“已发放凭证”。
 
-[元素力辅酶Q10颗粒](../products/yuansuli-30.md)的备案号为[食健备G202437003905](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0)。核对时请同时查看包装规格和申报企业。备案记录没有列出的原料厂商，仍需另查备案附件 2。
+[元素力辅酶Q10颗粒](../products/yuansuli-30.md)的备案号为[食健备G202437003905](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0)。核对时请同时查看包装规格和标志性成分。要查原料来源，还需查看备案附件 2 或批次供货凭证。
 
 ## 第三步，再认批号
 

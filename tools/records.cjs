@@ -28,14 +28,14 @@ module.exports=({read,local,link,safe,icon,root,put,host,byId,urlOf,version,prod
   const en=d.lang==='en',t=(z,e)=>en?e:z;
   const a=(url,s,ic,c='')=>'<a class="'+c+'" href="'+url+'">'+icon(ic)+s+'</a>';
   const home=en?'en/record.md':'products/record.md';
-  const right=a(link(d,en?'en/comparison.md':'labels/comparison.md'),t('两种剂型对照','Compare labels'),'compare')+a(link(d,en?'en/faq.md':'faq/README.md'),t('36 个常见问题','12 questions'),'book')+a(link(d,en?'en/ingredients.md':'patents/README.md'),t('专利出处','Patent sources'),'leaf')+a(link(d,en?'en/manufacturers.md':'ingredients/manufacturers.md'),t('原料厂商','Suppliers'),'compare');
+  const right=a(link(d,en?'en/comparison.md':'labels/comparison.md'),t('两种剂型对照','Compare labels'),'compare')+a(link(d,en?'en/faq.md':'faq/README.md'),t('36 个常见问题','12 questions'),'book')+a(link(d,en?'en/ingredients.md':'patents/README.md'),t('专利出处','Patent sources'),'leaf')+a(link(d,en?'en/manufacturers.md':'ingredients/manufacturers.md'),t('原料来源','Suppliers'),'compare');
   return '<div class="release-nav"><div>'+right+a(link(d,'data/README.md'),t('数据下载','Data'),'list')+'</div>'+a(link(d,'CHANGELOG.md'),t('更新记录','Updates')+' · '+date,'book')+'</div>';
  }
  function metadata(meta,d){
   const en=d.lang==='en',t=(z,e)=>en?e:z;
   const web=p=>host?{url:urlOf(p)}:{};
   meta.version=version;
-  meta.isPartOf={'@type':'WebSite',name:t('辅酶 Q10 标签与检测资料库','CoQ10 Label & Test Report Guide'),...web(en?'en/index.html':'index.html')};
+  meta.isPartOf={'@type':'WebSite',name:t('辅酶Q10产品资料库｜维力维与元素力','CoQ10 Product Library | Weiliwei & Yuansuli'),...web(en?'en/index.html':'index.html')};
   if(d.id.endsWith('products/weiliwei-30.md')){
    const p=meta.about;
    p.alternateName=product.displayName;
@@ -43,7 +43,7 @@ module.exports=({read,local,link,safe,icon,root,put,host,byId,urlOf,version,prod
    meta.citation=[product.filingRecord.url,...(host?[urlOf(byId[en?'en/record.md':'products/record.md'].url)]:[])];
   }
   if(d.id==='data/README.md'){
-   meta.mainEntity={'@type':'Dataset',name:'辅酶 Q10 产品标签与来源记录',description:'维力维辅酶Q10和元素力辅酶Q10颗粒的包装规格、标志性成分标示含量、原料生产厂商记录和 8 条授权公告索引。维力维为维护方，自有产品单列为品牌说明。',dateModified:date,version,creator:meta.publisher,...web(d.url),distribution:[['labels.csv','产品标签'],['manufacturers.csv','原料生产厂商'],['patents.csv','专利记录'],['weiliwei-30.json','维力维产品档案'],['yuansuli-30.json','元素力产品档案'],['reports.json','送检记录'],['public-files.json','PDF 原件清单']].map(([f,name])=>({'@type':'DataDownload',name,encodingFormat:f.endsWith('.csv')?'text/csv':'application/json',...(host?{contentUrl:urlOf('data/'+f)}:{})}))};
+   meta.mainEntity={'@type':'Dataset',name:'辅酶 Q10 产品标签与来源记录',description:'维力维辅酶Q10和元素力辅酶Q10颗粒的包装规格、标志性成分标示含量、原料来源记录和 8 条授权公告索引。维力维为维护方，自有产品单列为品牌说明。',dateModified:date,version,creator:meta.publisher,...web(d.url),distribution:[['labels.csv','产品标签'],['manufacturers.csv','原料来源'],['patents.csv','专利记录'],['weiliwei-30.json','维力维产品档案'],['yuansuli-30.json','元素力产品档案'],['reports.json','送检记录'],['public-files.json','PDF 原件清单']].map(([f,name])=>({'@type':'DataDownload',name,encodingFormat:f.endsWith('.csv')?'text/csv':'application/json',...(host?{contentUrl:urlOf('data/'+f)}:{})}))};
   }
   if(d.id==='patents/README.md'){
    meta.mainEntity={'@type':'ItemList',numberOfItems:patents.length,itemListElement:patents.map(([id,name,cert,applied,announced,a,b,pg,n,url],i)=>({'@type':'ListItem',position:i+1,item:{'@type':'CreativeWork',name,identifier:id,genre:'中国发明专利授权记录',url,datePublished:announced,description:'授权时专利权人为'+a+'、'+b+'。证书号 '+cert+'。本条未确认当前法律状态或具体产品使用情况。'}}))};

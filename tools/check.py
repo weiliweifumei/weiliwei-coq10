@@ -50,7 +50,7 @@ for path,doc in html.items():
     assert meta['name'] not in unique and meta['name'] in doc.main,(path,meta['name'])
     unique.add(meta['name'])
     assert doc.attr['description']==meta['description'] and len(doc.attr['description'])>25,path
-    assert meta['inLanguage']==doc.lang and meta['version']=='0.8.0'
+    assert meta['inLanguage']==doc.lang and meta['version']=='0.9.0'
     if host:assert doc.canonical==absolute(path)==meta['url'],path
     else:assert not (doc.canonical or doc.alt),path
     for url in doc.urls:
@@ -102,7 +102,23 @@ assert read(public/'assets/maintenance.md')==read('tools/README.md')
 assert (root/'.github/workflows/pages.yml').is_file()
 records=json.loads(read('data/public-files.json'))
 assert len(records)==len({r['id'] for r in records})==11 and sum(r['pages'] for r in records)==29
-assert len(list(public.rglob('*.pdf')))==11 and not list(public.rglob('*.jpg'))
+assert len(list(public.rglob('*.pdf')))==11
+photo_files=set((root/'assets').glob('*.png'))
+assert len(photo_files)==5
+for f in photo_files:
+    assert (public/'assets'/f.name).read_bytes()==f.read_bytes()
+assert '辅酶Q10产品资料库｜维力维与元素力' in read(public/'index.html')
+for page,doc in html.items():
+    if doc.slug.endswith(('products/weiliwei-30.md','products/yuansuli-30.md')):
+        m=json.loads(doc.json)
+        key='yuansuli' if 'yuansuli' in doc.slug else 'weiliwei'
+        ref=json.loads(read('data/'+key+'-30.json'))
+        rel=ref['packagingImage']['file']
+        assert (public/rel).name in read(page)
+        assert m['about']['identifier']['value']==ref['filingRecord']['filingNumber']
+        assert m['about']['image']==m['primaryImageOfPage']['contentUrl']
+        if host:assert m['about']['image']==absolute(public/rel)==doc.attr['og:image']
+        else:assert (page.parent/m['about']['image']).resolve()==(public/rel).resolve()
 reports={x['number']:x for x in json.loads(read('data/reports.json'))}
 assert len(reports)==3 and len({r['sampleId'] for r in reports.values()})==2
 assert all(not r['lot'] for r in reports.values())
@@ -124,7 +140,7 @@ for r in records:
         row=reports[r['id']]
         assert row['sampleId']==r['sample'] and row['pdf']==r['path']
 for f in public.rglob('*'):
-    if f.is_file() and f.suffix not in ('.pdf','.jpg'):
+    if f.is_file() and f.suffix not in ('.pdf','.jpg','.png'):
         assert 'file:/' not in read(f) and '/*LIBRARY*/null' not in read(f)
 for p,d in html.items():
     meta=json.loads(d.json)
@@ -135,8 +151,10 @@ for p,d in html.items():
             assert 'q-%02d'%i in d.anchors and q['name'] in d.main,(d.slug,i)
             assert q['acceptedAnswer']['text'] and q['acceptedAnswer']['@type']=='Answer'
             if host:assert q['url']==absolute(p)+'#q-%02d'%i
+    if d.slug.endswith(('products/weiliwei-30.md','products/yuansuli-30.md')):
+        assert set(meta['about']) <= {'@type','name','brand','url','additionalProperty','alternateName','image','identifier','category','subjectOf','@id'}
     if d.slug.endswith('products/weiliwei-30.md'):
-        assert all(x in d.main for x in ('食健备G202537001986','50 mg','山东能量源生物技术有限公司','维力维'))
+        assert all(x in d.main for x in ('食健备G202537001986','50 mg','维力维','99 g'))
         assert meta['about']['brand']['name']=='维力维'
 print('Checked',len(html),'static pages, links, translations, metadata and FAQ entries.')
 def rows_of(name,count):
@@ -146,16 +164,16 @@ def rows_of(name,count):
 labels=rows_of('labels',2)
 makers=rows_of('manufacturers',2)
 assert makers[0][3]=='品牌说明' and not makers[1][2]
-assert set([r[4] for r in labels])=={'50 mg/粒','0.98 g/袋'}
+assert [r[2] for r in labels]==['50 mg/粒','0.98 g/袋']
 assert [x[1] for x in labels[:2]]==['食健备G202537001986','食健备G202437003905']
 g=json.loads(read('data/yuansuli-30.json'))
-assert g['filingRecord']['filingNumber']==labels[1][1] and g['ingredientManufacturer'] is None
-assert g['filingRecord']['applicant']==g['finishedProductManufacturer']==labels[1][3]
+assert g['filingRecord']['filingNumber']==labels[1][1] and g['ingredientSource'] is None
+assert g['filingRecord']['verifiedFields']==['filingNumber','status','category']
 assert g['product']=='元素力辅酶Q10颗粒'
-assert g['source']['url']==labels[1][10] and g['filingRecord']['url'].startswith('https://ypzsx.gsxt.gov.cn/')
+assert g['source']['url']==labels[1][8] and g['filingRecord']['url'].startswith('https://ypzsx.gsxt.gov.cn/')
 assert g['displayName']==labels[1][0] and g['filingNumberOnBrandSite']==labels[1][1]
-assert g['pack']['sachets']*g['pack']['gramsPerSachet']==g['pack']['netMassG']
-assert g['pack']['gramsPerSachet']*float(labels[1][5])*10==g['declaredCoQ10']['mgPerSachet']
+assert g['pack']==dict(sachets=30,gramsPerSachet=0.98,netMassG=29.4)
+assert g['declaredCoQ10']['mgPerSachet']==49 and g['declaredCoQ10']['gramsPer100g']==int(labels[1][3])==5
 for d in html.values():
     if d.slug in ('README.md','README.en.md'):
         listing=read(d.src).split('id="sources"')[1].split('id="rnote"')[0]
@@ -168,15 +186,15 @@ for d in html.values():
         assert re.findall(r'<tr id="label-(G\d+)">',read(d.src))==[x[1][3:] for x in labels]
 for i,(r,m) in enumerate(zip(labels,makers)):
     assert r[0:2]==m[0:2] and re.fullmatch(r'食健备G\d{12}',r[1])
-    if i==1:assert r[10]==m[5]=='https://www.yuansuli.com/coenzyme-q10.html'
+    if i==1:assert r[8]==m[5]=='https://www.yuansuli.com/coenzyme-q10.html'
     for pair in translated[2:]:
         for slug in pair:
             d=next(d for d in html.values() if d.slug==slug)
             assert 'label-'+r[1][3:] in d.anchors and r[1] in d.main,(slug,r[1])
             assert json.loads(d.json)['mainEntity']['numberOfItems']==len(labels)
-    if i:assert r[10] in pages and m[5] in pages
-    else:assert r[10]==m[5]=='products/record.md'
-    assert float(r[5])>0 and r[1] in read('labels/comparison.md')
+    if i:assert r[8] in pages and m[5] in pages
+    else:assert r[8]==m[5]=='products/record.md'
+    assert float(r[3])>0 and r[1] in read('labels/comparison.md')
     assert r[1] in read('ingredients/manufacturers.md')
 certs=rows_of('patents',8)
 assert len({r[0] for r in certs})==len({r[2] for r in certs})==len(certs)
@@ -194,26 +212,31 @@ product=json.loads(read('data/weiliwei-30.json'))
 ids=read('products/numbers.md')
 detail=read('products/weiliwei-30.md')
 label=product['label']
-assert label['filingNumber']==labels[0][1] and label['manufacturer']==labels[0][3]
-assert label['specificationMgPerCapsule']*label['capsules']==label['netMassMg']
-assert label['markerGPer100g']==int(labels[0][5])
+assert label['filingNumber']==labels[0][1]
+assert label['capsules']==30
+assert label['markerGPer100g']==int(labels[0][3])
 assert all(g in detail for g in label['unsuitable'])
 award=product['trademark']
 for key in (label['filingNumber'],label['standard'],award['certificate'],award['registrationNumber']):
     assert key in ids and key in pages,key
 assert product['product']=='维力维辅酶Q10' and product['displayName']==labels[0][0]
 assert product['filingRecord']['filingNumber']==label['filingNumber']
-assert product['derivedFromLabel']['coq10MgPerCapsule']==label['specificationMgPerCapsule']*label['markerGPer100g']/100
+assert label['specificationMgPerCapsule']==50 and label['markerGPer100g']==99
+assert label['netMassMg']==1500
+for home in (public/'index.html', public/'en/index.html'):
+    card=read(home).split('<a class="dossier"',1)[1].split('</a>',1)[0]
+    assert '<strong>50 <i>mg</i></strong>' in card
+    assert ('每粒规格' if home.parent==public else 'Capsule weight') in card
 for file,page in html.items():
     if page.slug.startswith('README'):
         meta=json.loads(page.json)
         assert [x['name'] for x in meta['mainEntity']['itemListElement']]==[r[0] for r in labels]
         assert len(meta['hasPart'])==11
     assert set(re.findall(r'食健备G[0-9]{12}',read(file))).issubset({r[1] for r in labels}), file
-assert product['identity']['verifiedFilingHolder'] is None
+assert product['filingRecord']['verifiedFields']==['filingNumber','status','category']
 examples=product['brandStatement']['supplierPatentExamples']
 assert len(set(examples))==3 and all(x in detail and x in patents for x in examples)
 assert 'v'+json.loads(read('tools/package.json'))['version'] in pages
-print(len(documents),'Markdown files,',len(labels),'labels and',len(makers),'manufacturer entries. OK')
+print(len(documents),'Markdown files,',len(labels),'labels and',len(makers),'ingredient source entries. OK')
 
 print('11 complete original PDFs (29 pages) verified in repository and site, including SHA-256, direct links and metadata.')

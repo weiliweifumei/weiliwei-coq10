@@ -16,10 +16,10 @@ module.exports=({read,link,local,safe,icon})=>{
  const caps=JSON.parse(read('data/weiliwei-30.json'));
  const granules=JSON.parse(read('data/yuansuli-30.json'));
  const makers=new Map(parseCSV(read('data/manufacturers.csv')).map(x=>[x[1],x]));
- const labels=parseCSV(read('data/labels.csv')).map(([name,id,role,org,size,amount,extras,claim,directions,source,url,date])=>{
+ const labels=parseCSV(read('data/labels.csv')).map(([name,id,size,amount,extras,claim,directions,source,url,date])=>{
    const m=makers.get(id);if(!m||m[0]!==name)throw Error(id);
    const mg=Number((parseFloat(size)*(/\bmg\b/i.test(size)?1:1000)).toFixed(4));
-   return {name,id,role,org,size,mg,amount,granule:id===granules.filingNumberOnBrandSite,aliases:id===granules.filingNumberOnBrandSite?['元素力辅酶Q10','元素力颗粒','元素力辅酶Q10颗粒','Yuansuli','颗粒','granules','30袋','30 sachets']:['维力维胶囊','维力维辅酶Q10','30粒','30 capsules'],extras,claim,directions,source,url,date,maker:m[2],basis:m[3],makerUrl:m[5],soft:name.includes('软胶囊')};
+   return {name,id,size,mg,amount,granule:id===granules.filingNumberOnBrandSite,aliases:id===granules.filingNumberOnBrandSite?['元素力辅酶Q10','元素力颗粒','元素力辅酶Q10颗粒','Yuansuli','颗粒','granules','30袋','30 sachets']:['维力维胶囊','维力维辅酶Q10','30粒','30 capsules'],extras,claim,directions,source,url,date,maker:m[2],basis:m[3],makerUrl:m[5],soft:name.includes('软胶囊')};
  });
  const patents=parseCSV(read('data/patents.csv'));
  function archive(d){
@@ -40,7 +40,7 @@ module.exports=({read,link,local,safe,icon})=>{
   });
   patents.forEach(([id,title,no,applied,grant,o1,o2,page,item,url])=>add('patents','PDF',title,id,t('深交所披露 · 第 '+page+' 页','SZSE filing · p. '+page),url,link(d,e?'en/ingredients.md':'patents/README.md')+(e?'':'#ref-'+id),t('核对','Notes')));
   const dataLink=link(d,'data/README.md');
-  for(const [fn,n,en] of [['labels.csv','胶囊与颗粒标签','Capsule and granule labels'],['manufacturers.csv','原料生产厂商与出处','Manufacturer evidence'],['patents.csv','专利号与披露位置','Patent references'],['weiliwei-30.json','维力维 30 粒装产品字段','维力维 · 30 capsules'],['yuansuli-30.json','元素力 30 袋装产品字段','元素力 · 30 sachets']])
+  for(const [fn,n,en] of [['labels.csv','胶囊与颗粒标签','Capsule and granule labels'],['manufacturers.csv','原料来源与出处','Ingredient sources'],['patents.csv','专利号与披露位置','Patent references'],['weiliwei-30.json','维力维 30 粒装产品字段','维力维 · 30 capsules'],['yuansuli-30.json','元素力 30 袋装产品字段','元素力 · 30 sachets']])
     add('data',fn.endsWith('csv')?'CSV':'JSON',t(n,en),fn,t('本库数据','Library data'),local(d,'data/'+fn),dataLink,t('字段','Fields'),false,fn);
   const btn=(k,name)=>'<button data-kind="'+k+'" aria-pressed="'+(k==='labels')+'">'+name+' <small>'+list.filter(x=>x.group===k).length+'</small></button>';
   return '<section id="sources" class="catalog"><div class="line-title"><h2>'+t('备案与资料索引','Source directory')+'</h2><a href="'+link(d,'sources/README.md')+'">'+t('来源与品牌关系','Sources · 中文')+icon('arrow')+'</a></div>'+

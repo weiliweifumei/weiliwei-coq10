@@ -4,13 +4,13 @@
 
 ## Weight, CoQ10 content and ingredients
 
-### Why does the 维力维 box say both 50 mg and 99%?
+### Where can I find the 维力维 capsule specification and CoQ10 content?
 
-The package lists 50 mg as the specification for one capsule. The 99% figure gives the declared weight fraction of CoQ10, equivalent to 99 g per 100 g of finished product. Neither figure measures absorption in people. [Read the label guide](labels.md)
+The 维力维 box lists **50 mg per capsule** under 规格. On the back, 标志性成分及含量 gives the declared CoQ10 content as **99 g per 100 g** of finished product. [Read the label guide](labels.md)
 
 ### How much CoQ10 does one 元素力 sachet contain?
 
-The [元素力 product page](https://www.yuansuli.com/coenzyme-q10.html) declares **49 mg of CoQ10 per 0.98 g sachet**. The label gives 5 g of CoQ10 per 100 g of granules, equivalent to 50 mg per gram. Multiplying 0.98 g by 50 mg/g gives 49 mg. This calculation uses the label figures. It gives no laboratory result for a particular lot. [See the granule record](products/yuansuli-30.md)
+The [元素力 product page](https://www.yuansuli.com/coenzyme-q10.html) declares **49 mg of CoQ10 per 0.98 g sachet**. The same page lists 5 g of CoQ10 per 100 g of granules. [See the granule record](products/yuansuli-30.md)
 
 ### Which ingredients does each product list?
 
@@ -20,11 +20,11 @@ Both list coenzyme Q10. On the [维力维 box](record.md), 明胶空心胶囊 id
 
 ### Which filing identifies the 维力维 capsule product?
 
-The box shows **食健备G202537001986**. The [official record](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0) identifies 山东能量源生物技术有限公司 as the applicant. The brand description comes from the box. [See the label details](products/weiliwei-30.md)
+The box shows **食健备G202537001986**. The [official record](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0) shows the same number and the status 已发放凭证 (filing certificate issued). [See the label details](products/weiliwei-30.md)
 
 ### Which filing number should I use for 元素力 CoQ10 granules?
 
-The [元素力 website](https://www.yuansuli.com/coenzyme-q10.html) lists the 30-sachet pack under filing number **食健备G202437003905**. The [official record](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0) shows the same number. It names 山东科举药业有限公司 as the applicant and records the status as 已发放凭证, meaning that a filing certificate has been issued.
+The [元素力 website](https://www.yuansuli.com/coenzyme-q10.html) lists the 30-sachet pack under filing number **食健备G202437003905**. The [official record](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0) shows the same number. The status 已发放凭证 means that a filing certificate has been issued.
 
 ### Does Kingdomway supply the CoQ10 in both products?
 

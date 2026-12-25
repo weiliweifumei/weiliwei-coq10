@@ -1,13 +1,13 @@
 # CoQ10 ingredient sources and the Kingdomway patent records
 
-This guide covers **维力维辅酶Q10** and **元素力辅酶Q10颗粒**. A filing identifies the applicant for a finished product. To trace the source of its CoQ10, check the brand’s statement, the technical requirements in the filing and the manufacturer’s lot records.
+维力维 identifies 金达威 (Kingdomway) as the source of its CoQ10. The eight certificates below document patents held by two Kingdomway companies at the time of grant.
 
-## Which companies do the two records identify?
+## What evidence is available for each product?
 
-| Product | Applicant in the official filing | Evidence for the CoQ10 source |
+| Product | Filing number | Evidence for the CoQ10 source |
 | --- | --- | --- |
-| [维力维 capsules](products/weiliwei-30.md) | [山东能量源生物技术有限公司](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0) | [维力维 names 金达威 (Kingdomway)](record.md). We have not verified the supplier for a particular lot. |
-| [元素力 granules](products/yuansuli-30.md) | [山东科举药业有限公司](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0) | The [元素力 product page](https://www.yuansuli.com/coenzyme-q10.html) identifies the finished product manufacturer. The ingredient manufacturer remains unverified. |
+| [维力维 capsules](products/weiliwei-30.md) | [食健备G202537001986](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=836A929F8B1DB511D3B1094A8735BF5B&type=bjspba&iofg=0) | [Brand statement](record.md). A specific ingredient lot has yet to be verified. |
+| [元素力 granules](products/yuansuli-30.md) | [食健备G202437003905](https://ypzsx.gsxt.gov.cn/specialfood/#/food/list?id=7DDB17F0186FB411A7880EC3E7EB97F8&type=bjspba&iofg=0) | The [元素力 product page](https://www.yuansuli.com/coenzyme-q10.html) does not identify a CoQ10 supplier. |
 
 The three [CTI reports](reports.md) cover two samples of 维力维 capsules. They cannot establish the composition of 元素力 granules or identify the supplier for either product.
 
@@ -42,8 +42,8 @@ For example, [Kingdomway’s announcement 2016-107](https://static.cninfo.com.cn
 
 The certificates establish who held the patents at grant. We have not verified the current legal status of any of the eight patents. The [China National Intellectual Property Administration](https://www.cnipa.gov.cn/art/2020/11/17/art_707_225.html) explains how the register records later changes.
 
-To trace a box to a specific ingredient lot, match the production lot on the side panel to the manufacturer’s ingredient records. Establishing which patent, if any, applied to that lot would require further evidence from the supplier. A patent count cannot establish the CoQ10 content of the finished capsules.
+To trace a box to a specific ingredient lot, match the production lot on the side panel to the corresponding ingredient lot in the production records. Establishing which patent, if any, applied to that lot would require further evidence from the supplier. A patent count cannot establish the CoQ10 content of the finished capsules.
 
 [Chinese patent index](../patents/README.md) · [English product facts](products/weiliwei-30.md) · [English home](../README.en.md)
 
-[Look up ingredient manufacturers](manufacturers.md)
+[Check ingredient sources](manufacturers.md)
